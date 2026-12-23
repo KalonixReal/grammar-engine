@@ -4,6 +4,8 @@ An offline English grammar and spelling correction system developed under **Veri
 
 [Research notebook](https://kalonixreal.github.io/grammar-engine/) · [Latest release (v9.7.5)](https://github.com/KalonixReal/grammar-engine/releases/tag/v9.7.5-bundle) · [Research protocol](research/protocol.md)
 
+[Hugging Face model artifacts (v9.7.2)](https://huggingface.co/Kalion1Kalion/grammar-engine-v9.7.2)
+
 ## Project overview
 
 The engine combines a deterministic, precision-first rule cascade with an experimental neural edit tagger. It runs in a single-file HTML editor without a server. The shipped tagger is dormant by threshold; prior tagger experiments did not improve the rule cascade. The research question is whether engineering agents can improve external generalization without making already-correct writing worse or exceeding offline deployment constraints.
