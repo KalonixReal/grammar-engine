@@ -1,0 +1,18 @@
+[
+ {"id":"D01","input":"She walk to school every morning.","acceptable":["She walks to school every morning."]},
+ {"id":"D02","input":"These results is encouraging.","acceptable":["These results are encouraging."]},
+ {"id":"D03","input":"The colour of the panel is blue.","acceptable":["The colour of the panel is blue."]},
+ {"id":"D04","input":"He has lived here since 2020.","acceptable":["He has lived here since 2020."]},
+ {"id":"D05","input":"I bought a umbrella yesterday.","acceptable":["I bought an umbrella yesterday."]},
+ {"id":"D06","input":"The two children was excited.","acceptable":["The two children were excited."]},
+ {"id":"D07","input":"The list of items was incomplete.","acceptable":["The list of items was incomplete."]},
+ {"id":"D08","input":"They have already finished the task.","acceptable":["They have already finished the task."]},
+ {"id":"D09","input":"Please send me the report when it is ready.","acceptable":["Please send me the report when it is ready."]},
+ {"id":"D10","input":"Yesterday I go to the library.","acceptable":["Yesterday I went to the library."]},
+ {"id":"D11","input":"The committee meets on Friday.","acceptable":["The committee meets on Friday."]},
+ {"id":"D12","input":"This device need a replacement battery.","acceptable":["This device needs a replacement battery."]},
+ {"id":"D13","input":"The programmes were organised efficiently.","acceptable":["The programmes were organised efficiently."]},
+ {"id":"D14","input":"I am interested in learning more.","acceptable":["I am interested in learning more."]},
+ {"id":"D15","input":"Both proposal were accepted.","acceptable":["Both proposals were accepted."]},
+ {"id":"D16","input":"Auckland is in New Zealand.","acceptable":["Auckland is in New Zealand."]}
+]

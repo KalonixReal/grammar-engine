@@ -1,0 +1,11 @@
+{
+  "scope": "16 hand-authored development examples; exact sentence match only; no AI model evaluated by built-in modes",
+  "total": 16,
+  "clean": 9,
+  "error_cases": 7,
+  "fully_corrected": 0,
+  "false_alerts": 0,
+  "correction_rate": 0.0,
+  "clean_false_alert_rate": 0.0,
+  "exact_accuracy": 0.5625
+}
